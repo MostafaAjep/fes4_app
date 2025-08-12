@@ -1,0 +1,40 @@
+import 'package:flutter/material.dart';
+
+class AllColors {
+  static const Color black = Color(0xff000000);
+  static const Color white = Color(0xffF9F9F9);
+  static const Color whiteBorder = Color(0xffE0E0E0);
+  static const Color whiteContainer = Color(0xffF5F5F5);
+  static const Color whiteContainerBorder = Color(0xffE5E5E5);
+  static const Color textFieldBackGround = Color(0xffF7F8F8);
+  static const Color dividerColor = Color(0xffF8F8FA);
+  static const Color whitee = Color(0xffF7F7F8);
+  static const Color cameraBlack = Color(0xff1B2431);
+  static const Color dividerGreyColor = Color(0xffCACACA);
+  static const Color rightGreen = Color(0xff1DBF44);
+  static const Color shadow2 = Color(0x1A202122);
+  static const Color lightGrey = Color(0xffACACAC);
+  static const Color timeWhite = Color(0xffEEEEF0);
+  static const Color whiteBase = Color(0xffFFFFFF);
+  static const Color grey = Color(0xff8E8E8E);
+  static const Color grayLight = Color(0xffD9D9D9);
+  static const Color red = Color(0xFFFF0000);
+  static const Color redAccent = Color(0xffFE3F35);
+  static const Color blue = Color(0xff07298B);
+  static const Color darkBlue = Color(0xffBCBCBC);
+  static const Color yellow = Color(0xffFEDC34);
+  static const Color green = Color(0xff08714D);
+  static const Color greenLight = Color(0xff06D37D);
+  static const Color yellowLight = Color(0xffFFE8C5);
+  static const Color darkBackGround = Color(0xff202122);
+  static const Color wightBackGround = Color(0xffEDEDED);
+  static const Color darkText = Color(0xff888888);
+  static const Color hintText = Color(0xffADADAD);
+  static const Color blackOpacity = Color(0xFF212121);
+  static const Color whiteOpacity = Color(0xFFF0F0F0);
+  static const Color grayOpacity = Color(0xFF898A8D);
+  static const Color orang = Color(0xFFFF7068);
+  static const Color dark = Color(0xFF313131);
+  static const Color divider = Color(0xFFF7F7F7);
+  static const Color transparent = Colors.transparent;
+}
